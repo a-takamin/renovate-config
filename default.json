@@ -1,0 +1,10 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:best-practices",
+    "github>a-takamin/renovate-config//rules/add_renovate_label.json",
+    "github>a-takamin/renovate-config//rules/automerge_dev_dependencies.json",
+    "github>a-takamin/renovate-config//rules/minimum_release_age.json",
+    "github>a-takamin/renovate-config//rules/pin_digest.json",
+  ]
+}
